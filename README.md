@@ -1,11 +1,11 @@
 ### Hi there 👋
 
-I'm Andrii, a Senior Software Engineer at JetBrains working on the Kotlin/JS compiler ([commits](https://github.com/JetBrains/kotlin/commits?author=seclerp)). Before that, I worked on Rider, where I designed and built .NET WebAssembly debugging and hot reload, and maintained the NuGet package management engine. Outside work, these days I'm building language tooling in Rust and .NET.
+I'm Andrii, a Senior Software Engineer at JetBrains working on the Kotlin/JS and Kotlin/Wasm compilers ([commits](https://github.com/JetBrains/kotlin/commits?author=seclerp)). Before that, I worked on Rider, where I designed and built its .NET WebAssembly debugger and hot reload, and maintained the NuGet package management engine. I also helped launch ReSharper for VS Code. Outside work, these days I'm building language tooling in Rust and .NET.
 
 **Projects 🛠️**
 
 - [rider-efcore](https://github.com/JetBrains/rider-efcore): Entity Framework Core support for Rider, bundled with the IDE
-- [rider-monogame](https://github.com/seclerp/rider-monogame), [rider-msbuild-devkit](https://github.com/seclerp/rider-msbuild-devkit): MonoGame and MSBuild support for Rider
+- [rider-monogame](https://github.com/seclerp/rider-monogame), [rider-msbuild-devkit](https://github.com/seclerp/rider-msbuild-devkit): MonoGame assets and MSBuild SDK development in Rider
 - [zed-bril](https://github.com/seclerp/zed-bril), [intellij-bril](https://github.com/seclerp/intellij-bril), [tree-sitter-bril](https://github.com/seclerp/tree-sitter-bril): Bril IR support for Zed and JetBrains IDEs
 - [dotnet-chrome-protocol](https://github.com/seclerp/dotnet-chrome-protocol): Chrome DevTools Protocol client for .NET
 
@@ -14,8 +14,8 @@ I've also contributed to [Cesium](https://github.com/ForNeVeR/Cesium/pulls?q=is%
 **Talks 🎤**
 
 - Hidden Difficulties of Debugger Implementation for .NET Wasm Apps: [JetBrains .NET Day '23](https://www.youtube.com/watch?v=eS4SMDd9jH0), [.NET fwdays'23](https://www.youtube.com/watch?v=4zThdT3CUMM) (in Ukrainian), [article](https://blog.jetbrains.com/dotnet/2023/11/07/how-jetbrains-rider-implemented-net-webassembly-debugging), [materials](https://github.com/seclerp/dotnet-fwdays-2023)
-- Blazor Wasm Hot Reload Explained: [JetBrains .NET Day '24](https://www.youtube.com/watch?v=MGUPW9sK2Vg), [materials](https://github.com/seclerp/dotnet-days-24-materials)
+- Into the Rabbit Hole of Blazor Wasm Hot Reload: [JetBrains .NET Days '24](https://www.youtube.com/watch?v=MGUPW9sK2Vg), [materials](https://github.com/seclerp/dotnet-days-24-materials)
 
-💬 Always happy to talk compilers, debuggers and editors.
+Always happy to talk compilers, debuggers and editors! 💬
 
 Say hi: [seclerp.me](https://seclerp.me) · [LinkedIn](https://www.linkedin.com/in/seclerp/)
