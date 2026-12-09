@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Andrii, a Senior Software Engineer at JetBrains working on the **Kotlin/JS and Kotlin/Wasm compilers** ([commits](https://github.com/JetBrains/kotlin/commits?author=seclerp)). Before that, I worked on Rider, where I designed and built its **.NET WebAssembly debugger and hot reload**, and maintained the NuGet package management engine. I also helped launch ReSharper for VS Code. Outside work, these days I'm building language tooling in Rust and .NET.
+I'm Andrii, a Senior Software Engineer at JetBrains working on the **Kotlin/JS compiler** ([commits](https://github.com/JetBrains/kotlin/commits?author=seclerp)). Before that, I worked on Rider, where I designed and built its **.NET WebAssembly debugger and hot reload**, and maintained the NuGet package management engine. I also helped launch ReSharper for VS Code. Outside work, these days I'm building language tooling in Rust and .NET.
 
 **Projects 🛠️**
 
